@@ -136,7 +136,7 @@ This project was completed as part of the JPMorgan Chase Software Engineering Vi
 ## 👤 Author
 
 **Aryan Gaikwad**
-Java Full Stack & Spring Boot Backend Developer |
-Aspiring Software Engineer
+Java Full Stack & Spring Boot Backend Developer | AI Backend Developer
+Aspiring Software Engineer 
 
 ---
